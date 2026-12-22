@@ -1,5 +1,4 @@
 {
-    "JMX_Loadingscreen":  "1.0.0",
     "JMX_Pausemenu":  "1.0.0",
     "JMX_Safezone-Creator":  "1.0.0",
     "JMX_Entry-Creator":  "1.0.0",
@@ -19,5 +18,6 @@
     "Jmx_HudSystem":  "1.3.1",
     "JMX_WeatherZone":  "2.0.4",
     "JMX_Inventory":  "1.2.1",
-    "JMX_Shop-Creator":  "1.1.0"
+    "JMX_Shop-Creator":  "1.1.0",
+    "JMX_Loadingscreen":  "1.0.1"
 }
